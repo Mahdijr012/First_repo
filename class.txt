@@ -1,5 +1,13 @@
 stage changes commands:
 - adding a single file: git add file-name
 -adding multiple files: 
-1~git add __all
+1~git add --all
 2~git add .
+
+3.commit: to commit changes is to take snapshot of the track files i.e saved
+it is the only stage files that can be saved
+how to save our changes: git commit -m "message"
+
+4- push : uploading ur local changes
+command: git push -u origin
+
