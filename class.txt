@@ -1,0 +1,5 @@
+stage changes commands:
+- adding a single file: git add file-name
+-adding multiple files: 
+1~git add __all
+2~git add .
